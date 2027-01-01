@@ -6,7 +6,7 @@
   <title>Amir A. Abed — Radar Software Engineer</title>
   <meta name="description" content="Amir A. Abed — radar software engineer at RTX in Orange County, California, working on radar algorithms, signal processing and machine learning. M.S. Electrical Engineering, University of Arizona.">
   <link rel="icon" href="Triple_A_Logo.1.jpg" type="image/jpeg">
-  <link rel="stylesheet" type="text/css" href="css/style.css?v=2026-10a">
+  <link rel="stylesheet" type="text/css" href="css/style.css?v=2026-12a">
   <script>/* apply a stored theme before first paint, or the page flashes light */
 (function(){try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
   <script src="https://kit.fontawesome.com/f5adb49572.js" crossorigin="anonymous"></script>
@@ -55,20 +55,26 @@
         <section class="section">
           <h2 class="section-title">Featured work</h2>
           <p class="section-sub">What I'm building at the moment.</p>
-          <div class="featured-grid" style="max-width:420px">
+          <div class="featured-grid">
 
-            <article class="project-card">
-              <a class="project-cover" href="https://denosgarden.com" target="_blank" rel="noopener">
-                <img src="images/cover-denosgarden.svg" alt="A seedling germinating in soil, between a sowing date and a plant-out date">
+            <article class="project-card feature-wide">
+              <a class="feature-logo" href="https://denosgarden.com" target="_blank" rel="noopener">
+                <img src="images/logo-denosgarden.png" alt="Deno's Garden logo: a green four-leaf seedling" width="192" height="192">
               </a>
               <div class="project-body">
-                <div class="project-meta">2026 · Solo</div>
-                <h3><a href="https://denosgarden.com" target="_blank" rel="noopener">Deno's Garden</a><span class="badge-wip">Work in progress</span></h3>
-                <p>A seed germination reference: published propagation protocols turned into structured, ordered steps, and those steps turned into real sowing and plant-out dates.</p>
-                <p>Actively being built — expect rough edges.</p>
-                <div class="tags"><span class="tag">Astro</span><span class="tag">TypeScript</span><span class="tag">SQLite</span><span class="tag">Python</span></div>
+                <div class="project-meta">2026 · Solo · denosgarden.com</div>
+                <h3><a href="https://denosgarden.com" target="_blank" rel="noopener">Deno's Garden</a><span class="badge-live">Live</span></h3>
+                <p class="feature-tagline">Grow plants from seed, one step at a time.</p>
+                <p>A free germination reference built on N. C. Deno's public-domain <em>Seed Germination Theory and Practice</em>. Published protocols become ordered, typed steps, and those steps become real sowing and plant-out dates for wherever you garden — which is why a species like <em>Trillium grandiflorum</em>, with double dormancy, has to be started ten months before it goes in the ground.</p>
+                <ul class="feature-stats">
+                  <li><strong>1,672</strong>species, each checked by hand</li>
+                  <li><strong>4,540</strong>germination protocols</li>
+                  <li><strong>32,883</strong>ZIP codes for local frost dates</li>
+                </ul>
+                <p class="feature-more">Species search and an A–Z index, a sowing planner built on NOAA's 1991–2020 frost normals, a hardiness-zone map with ZIP lookup, photo plant ID, and germination trials sent in by readers.</p>
+                <div class="tags"><span class="tag">Astro</span><span class="tag">TypeScript</span><span class="tag">SQLite</span><span class="tag">Python</span><span class="tag">Cloudflare</span></div>
                 <div class="project-links">
-                  <a href="https://denosgarden.com" target="_blank" rel="noopener">denosgarden.com <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                  <a href="https://denosgarden.com" target="_blank" rel="noopener">Visit denosgarden.com <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                 </div>
               </div>
             </article>
@@ -83,6 +89,11 @@
               <img class="hobby-img" src="images/hobby-hiking.jpg" alt="Amir on a snowy mountain summit above a wide valley" width="675" height="900" style="object-position:center 58%" loading="lazy">
               <h3>Hiking</h3>
               <p>When the weather is nice, I enjoy finding a new trail with a great view. It's a great way to get my steps in and become more in touch with nature.</p>
+            </div>
+            <div class="focus-card">
+              <img class="hobby-img" src="images/hobby-gardening.jpg" alt="A spreading clump of nasturtiums with round leaves in a garden bed" width="900" height="675" loading="lazy">
+              <h3>Gardening</h3>
+              <p>Mostly natives and whatever I can raise from seed — milkweed for the monarchs, and a lot of patience. Some species need ten months of alternating cold and warm before they'll even sprout. This is the hobby that turned into Deno's Garden.</p>
             </div>
             <div class="focus-card">
               <img class="hobby-img hobby-contain" src="images/hobby-reading.jpg" alt="Meme: a man in a barber's cape absorbed in a Goosebumps book" width="750" height="750" loading="lazy">
